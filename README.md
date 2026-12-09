@@ -29,4 +29,4 @@ HTML, CSS and vanilla JavaScript.
 
 ## Author
 
-Abdallah Mohamed Ali — [@abdullahprocom](https://github.com/abdullahprocom)
+Abdallah Mohamed Ali — [@abdallah-eg](https://github.com/abdallah-eg)
